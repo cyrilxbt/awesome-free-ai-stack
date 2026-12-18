@@ -5,7 +5,7 @@
 **A curated, honest list of AI you can use for $0: LLM APIs, coding agents, media models, embeddings, search, GPUs and local runtimes.**
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-![Services](https://img.shields.io/badge/services-63-7c5cff?style=flat-square)
+![Services](https://img.shields.io/badge/services-60-7c5cff?style=flat-square)
 ![Categories](https://img.shields.io/badge/categories-7-00b894?style=flat-square)
 ![Updated](https://img.shields.io/badge/updated-2026--12--17-1f7a5a?style=flat-square)
 ![License](https://img.shields.io/badge/license-CC0-111?style=flat-square)
@@ -50,7 +50,7 @@ resp = client.chat.completions.create(
 print(resp.choices[0].message.content)
 ```
 
-Swap `base_url` for any other entry with a base URL (Groq, OpenRouter, Cerebras, Mistral, a local Ollama…) and you're done. Stack several with a router like [LiteLLM](https://github.com/BerriAI/litellm) to fail over when one hits its limit.
+Swap `base_url` for any other entry with a base URL (Groq, OpenRouter, Mistral, a local Ollama…) and you're done. Stack several with a router like [LiteLLM](https://github.com/BerriAI/litellm) to fail over when one hits its limit.
 
 ## 🧭 Pick your path
 
@@ -58,16 +58,16 @@ Swap `base_url` for any other entry with a base URL (Groq, OpenRouter, Cerebras,
 |---|---|
 | Chat with strong models for free, today | Google AI Studio, Groq, OpenRouter `:free` models |
 | Build an app with no credit card | Filter for ✅ on the [website](#-searchable-website) |
-| Run a coding agent without a subscription | Gemini CLI, Qwen Code, or OpenCode / Aider / Cline + a free key |
+| Run a coding agent without a subscription | Antigravity CLI, Qwen Code, or OpenCode / Aider / Cline + a free key |
 | Give my agent web access | Jina Reader, Tavily, SearXNG |
 | Train or fine-tune | Kaggle, Colab, Lightning AI |
 | Stay private and unlimited | Ollama, LM Studio, llama.cpp |
 
 ## 📚 Contents
 
-- [🧠 LLM APIs](#-llm-apis) (17)
-- [👩‍💻 Coding agents & IDEs](#-coding-agents--ides) (11)
-- [🎨 Image, video & voice](#-image-video--voice) (7)
+- [🧠 LLM APIs](#-llm-apis) (16)
+- [👩‍💻 Coding agents & IDEs](#-coding-agents--ides) (10)
+- [🎨 Image, video & voice](#-image-video--voice) (6)
 - [🧬 Embeddings & rerank](#-embeddings--rerank) (5)
 - [🔎 Search & scraping](#-search--scraping) (7)
 - [⚡ Free GPUs & notebooks](#-free-gpus--notebooks) (6)
@@ -80,15 +80,14 @@ Swap `base_url` for any other entry with a base URL (Groq, OpenRouter, Cerebras,
 | [OpenRouter](https://openrouter.ai) | 🟢 Free | Dozens of open models with a `:free` suffix behind one key | Small daily cap on free models; rises after a one-time credit purchase | ✅ | `https://openrouter.ai/api/v1` |
 | [Google AI Studio](https://aistudio.google.com) | 🟢 Free | Free tier on Gemini Flash / Flash-Lite and Gemma, plus web playground | Per-model RPM/RPD; free-tier data may improve Google products | ✅ | `https://generativelanguage.googleapis.com/v1beta/openai/` |
 | [Groq](https://console.groq.com) | 🟢 Free | Very fast Llama, Qwen, GPT-OSS and Whisper | Per-model per-minute and per-day limits | ✅ | `https://api.groq.com/openai/v1` |
-| [Cerebras Inference](https://cloud.cerebras.ai) | 🟢 Free | Thousands of tokens/sec on open models | Daily token budget; shorter context than paid | ✅ | `https://api.cerebras.ai/v1` |
+| [Cerebras Inference](https://cloud.cerebras.ai) | 🎁 One-time | One-time $5 promotional credit for evaluation | Expires 30 days after activation; card required | 💳 | `https://api.cerebras.ai/v1` |
 | [Mistral La Plateforme](https://console.mistral.ai) | 🟢 Free | "Experiment" plan covering most Mistral models incl. Codestral | Low rate limits; phone verification; may train on free-plan data | ✅ | `https://api.mistral.ai/v1` |
-| [GitHub Models](https://github.com/marketplace/models) | 🟢 Free | OpenAI, Meta, Mistral, DeepSeek and more with a GitHub token | Per-model daily caps; prototyping only | ✅ | `https://models.github.ai/inference` |
 | [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) | 🔁 Renews | Daily "Neurons" allocation across text, image, embedding and speech | Resets daily 00:00 UTC | ✅ | `https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1` |
 | [NVIDIA NIM](https://build.nvidia.com) | 🟢 Free | Hosted endpoints for many open models (Developer Program) | Prototyping only; per-minute limits | ✅ | `https://integrate.api.nvidia.com/v1` |
 | [Hugging Face Inference Providers](https://huggingface.co/docs/inference-providers) | 🔁 Renews | Monthly credit routed to many providers via one HF token | Small credit on free accounts | ✅ | `https://router.huggingface.co/v1` |
 | [Cohere](https://dashboard.cohere.com) | 🔁 Renews | Trial key for Command, Embed and Rerank | Monthly call cap; no production use | ✅ | `https://api.cohere.ai/compatibility/v1` |
 | [SambaNova Cloud](https://cloud.sambanova.ai) | 🟢 Free | Fast hosted Llama, DeepSeek and Qwen | Per-model rate limits | ✅ | `https://api.sambanova.ai/v1` |
-| [Z.ai GLM Flash](https://z.ai) | 🟢 Free | GLM "Flash" text and vision models priced at $0 | Only Flash variants; concurrency limits | ❔ | `https://api.z.ai/api/paas/v4/` |
+| [Z.ai GLM Flash](https://z.ai) | 🟢 Free | GLM-4.7-Flash, GLM-4.5-Flash and GLM-4.6V-Flash priced at $0 | Free Flash variants only; FlashX and GLM-5.x paid | ✅ | `https://api.z.ai/api/paas/v4/` |
 | [SiliconFlow](https://siliconflow.com) | 🟢 Free | Several small open models permanently free | Modest free-model limits | ❔ | `https://api.siliconflow.com/v1` |
 | [OVHcloud AI Endpoints](https://endpoints.ai.cloud.ovh.net) | 🟢 Free | Try catalog models anonymously, no key | A few requests/min per IP | ✅ | `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` |
 | [AI Horde](https://aihorde.net) | 🟢 Free | Volunteer-run text and image generation, no account | Queue-based, no SLA | ✅ | `https://oai.aihorde.net/v1` |
@@ -99,7 +98,6 @@ Swap `base_url` for any other entry with a base URL (Groq, OpenRouter, Cerebras,
 
 | Tool | Tier | What you get | Limits | Card |
 |---|---|---|---|---|
-| [Gemini CLI](https://github.com/google-gemini/gemini-cli) | 🟢 Free | Open-source terminal agent; Google sign-in gives a generous free quota | Daily request limits | ✅ |
 | [Qwen Code](https://github.com/QwenLM/qwen-code) | 🟢 Free | Open-source CLI agent with free daily quota via Qwen OAuth | Daily request cap | ✅ |
 | [GitHub Copilot Free](https://github.com/features/copilot) | 🔁 Renews | Completions and chat in VS Code, JetBrains, github.com | Monthly completion/chat caps | ✅ |
 | [Windsurf](https://windsurf.com) | 🔁 Renews | AI IDE: unlimited tab completions + monthly agent credits | Monthly credit cap | ✅ |
@@ -120,7 +118,6 @@ Swap `base_url` for any other entry with a base URL (Groq, OpenRouter, Cerebras,
 | [Groq Whisper](https://console.groq.com/docs/speech-to-text) | 🟢 Free | Whisper large-v3 transcription at high speed | Audio-seconds caps | ✅ |
 | [ElevenLabs](https://elevenlabs.io) | 🔁 Renews | High-quality TTS and sound effects | Monthly character credits; attribution | ✅ |
 | [Leonardo.Ai](https://leonardo.ai) | 🔁 Renews | Image generation with daily free tokens | Free images are public | ✅ |
-| [Ideogram](https://ideogram.ai) | 🔁 Renews | Image model great at rendering text | Slow queue, public generations | ✅ |
 | [Cloudflare Workers AI (images)](https://developers.cloudflare.com/workers-ai/models/) | 🔁 Renews | FLUX and Stable Diffusion from the daily allocation | Shares daily Neurons budget | ✅ |
 
 ## 🧬 Embeddings & rerank
