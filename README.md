@@ -94,6 +94,7 @@ Swap `base_url` for any other entry with a base URL (Groq, OpenRouter, Cerebras,
 | [AI Horde](https://aihorde.net) | 🟢 Free | Volunteer-run text and image generation, no account | Queue-based, no SLA | ✅ | `https://oai.aihorde.net/v1` |
 | [Fireworks AI](https://fireworks.ai) | 🎁 One-time | Starter credit for serverless open models | Low limits until a card is added | ✅ | `https://api.fireworks.ai/inference/v1` |
 | [Scaleway Generative APIs](https://www.scaleway.com/en/generative-apis/) | 🎁 One-time | EU-hosted open models with free starter tokens | Billing account required | 💳 | `https://api.scaleway.ai/v1` |
+| [ReMynd](https://remyndai.com) | Freemium | Local photographic memory for your Mac and your AI agents. | - | - | [remyndai.com](https://remyndai.com) |
 
 ## 👩‍💻 Coding agents & IDEs
 
