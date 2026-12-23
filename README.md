@@ -5,9 +5,9 @@
 **A curated, honest list of AI you can use for $0: LLM APIs, coding agents, media models, embeddings, search, GPUs and local runtimes.**
 
 [![Awesome](https://awesome.re/badge-flat2.svg)](https://awesome.re)
-![Services](https://img.shields.io/badge/services-63-7c5cff?style=flat-square)
+![Services](https://img.shields.io/badge/services-64-7c5cff?style=flat-square)
 ![Categories](https://img.shields.io/badge/categories-7-00b894?style=flat-square)
-![Updated](https://img.shields.io/badge/updated-2026--12--17-1f7a5a?style=flat-square)
+![Updated](https://img.shields.io/badge/updated-2026--12--23-1f7a5a?style=flat-square)
 ![License](https://img.shields.io/badge/license-CC0-111?style=flat-square)
 
 **[🔍 Searchable website](#-searchable-website)** · **[🚀 Quick start](#-quick-start)** · **[📚 Contents](#-contents)** · **[🤝 Contribute](CONTRIBUTING.md)**
@@ -65,7 +65,7 @@ Swap `base_url` for any other entry with a base URL (Groq, OpenRouter, Cerebras,
 
 ## 📚 Contents
 
-- [🧠 LLM APIs](#-llm-apis) (17)
+- [🧠 LLM APIs](#-llm-apis) (18)
 - [👩‍💻 Coding agents & IDEs](#-coding-agents--ides) (11)
 - [🎨 Image, video & voice](#-image-video--voice) (7)
 - [🧬 Embeddings & rerank](#-embeddings--rerank) (5)
@@ -94,6 +94,7 @@ Swap `base_url` for any other entry with a base URL (Groq, OpenRouter, Cerebras,
 | [AI Horde](https://aihorde.net) | 🟢 Free | Volunteer-run text and image generation, no account | Queue-based, no SLA | ✅ | `https://oai.aihorde.net/v1` |
 | [Fireworks AI](https://fireworks.ai) | 🎁 One-time | Starter credit for serverless open models | Low limits until a card is added | ✅ | `https://api.fireworks.ai/inference/v1` |
 | [Scaleway Generative APIs](https://www.scaleway.com/en/generative-apis/) | 🎁 One-time | EU-hosted open models with free starter tokens | Billing account required | 💳 | `https://api.scaleway.ai/v1` |
+| [X-APIKEY](https://x-apikey.com/free-token) | 🔁 Renews | Two open models (`deepseek-v4.1-flash-1017`, `hy4-flash`) via daily Free Token check-in, plus 4K image and XVoice TTS/STT | 100 requests/day and 3M tokens/model/day; CAPTCHA check-in; resets 00:00 UTC+7 | ✅ | `https://api.x-apikey.com/v1` |
 
 ## 👩‍💻 Coding agents & IDEs
 

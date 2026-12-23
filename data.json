@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-23",
   "categories": [
     { "id": "llm", "icon": "🧠", "name": "LLM APIs", "blurb": "Hosted chat/completion APIs you can call for $0." },
     { "id": "coding", "icon": "👩‍💻", "name": "Coding agents & IDEs", "blurb": "AI pair programmers with a real free tier, or open source and bring-your-own-key." },
@@ -27,6 +27,7 @@
     { "n": "OVHcloud AI Endpoints", "u": "https://endpoints.ai.cloud.ovh.net", "c": "llm", "t": "free", "card": "no", "what": "Try catalog models anonymously, no API key needed.", "limits": "Anonymous use is limited to a few requests per minute per IP.", "base": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1" },
     { "n": "AI Horde", "u": "https://aihorde.net", "c": "llm", "t": "free", "card": "no", "what": "Crowdsourced, volunteer-run text and image generation. No account needed.", "limits": "Queue-based with no SLA; registered users get priority over anonymous ones.", "base": "https://oai.aihorde.net/v1" },
     { "n": "Fireworks AI", "u": "https://fireworks.ai", "c": "llm", "t": "once", "card": "no", "what": "Starter credit for fast serverless open-model inference.", "limits": "One-time credit; low rate limits until a card is added.", "base": "https://api.fireworks.ai/inference/v1" },
+    { "n": "X-APIKEY", "u": "https://x-apikey.com/free-token", "c": "llm", "t": "renews", "card": "no", "what": "OpenAI-compatible gateway; daily Free Token check-in unlocks 100 requests/day and 3M tokens/model/day for deepseek-v4.1-flash-1017 and hy4-flash, plus 4K image, XVoice TTS/STT and a B2B catalog.", "limits": "Daily check-in requires CAPTCHA; resets 00:00 UTC+7; referral adds +50 requests and +2M tokens; other usage is self-serve pay-as-you-go from about $1 USD.", "base": "https://api.x-apikey.com/v1" },
 
     { "n": "Gemini CLI", "u": "https://github.com/google-gemini/gemini-cli", "c": "coding", "t": "free", "card": "no", "what": "Open-source terminal coding agent; sign in with a Google account for a generous free quota.", "limits": "Daily request limits on the free personal tier." },
     { "n": "GitHub Copilot Free", "u": "https://github.com/features/copilot", "c": "coding", "t": "renews", "card": "no", "what": "Completions and chat in VS Code, JetBrains and github.com.", "limits": "Monthly caps on completions and chat/premium requests." },
