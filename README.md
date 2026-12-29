@@ -67,7 +67,7 @@ Swap `base_url` for any other entry with a base URL (Groq, OpenRouter, Cerebras,
 
 - [🧠 LLM APIs](#-llm-apis) (17)
 - [👩‍💻 Coding agents & IDEs](#-coding-agents--ides) (11)
-- [🎨 Image, video & voice](#-image-video--voice) (7)
+- [🎨 Image, video & voice](#-image-video--voice) (8)
 - [🧬 Embeddings & rerank](#-embeddings--rerank) (5)
 - [🔎 Search & scraping](#-search--scraping) (7)
 - [⚡ Free GPUs & notebooks](#-free-gpus--notebooks) (6)
