@@ -65,7 +65,7 @@ Swap `base_url` for any other entry with a base URL (Groq, OpenRouter, Cerebras,
 
 ## 📚 Contents
 
-- [🧠 LLM APIs](#-llm-apis) (17)
+- [🧠 LLM APIs](#-llm-apis) (18)
 - [👩‍💻 Coding agents & IDEs](#-coding-agents--ides) (11)
 - [🎨 Image, video & voice](#-image-video--voice) (7)
 - [🧬 Embeddings & rerank](#-embeddings--rerank) (5)
@@ -88,6 +88,7 @@ Swap `base_url` for any other entry with a base URL (Groq, OpenRouter, Cerebras,
 | [Hugging Face Inference Providers](https://huggingface.co/docs/inference-providers) | 🔁 Renews | Monthly credit routed to many providers via one HF token | Small credit on free accounts | ✅ | `https://router.huggingface.co/v1` |
 | [Cohere](https://dashboard.cohere.com) | 🔁 Renews | Trial key for Command, Embed and Rerank | Monthly call cap; no production use | ✅ | `https://api.cohere.ai/compatibility/v1` |
 | [SambaNova Cloud](https://cloud.sambanova.ai) | 🟢 Free | Fast hosted Llama, DeepSeek and Qwen | Per-model rate limits | ✅ | `https://api.sambanova.ai/v1` |
+| [Seb AI](https://sebaioffical.lovable.app) | 🟢 Free | Free AI chat with no sign-up; free S1 Mini, S1, S1 Pro, S2, Coder and S3 models, API available, tools and reasoning supported, trained by Seb AI Inc. | Premium S4 and S4.1 models | ✅ | — |
 | [Z.ai GLM Flash](https://z.ai) | 🟢 Free | GLM "Flash" text and vision models priced at $0 | Only Flash variants; concurrency limits | ❔ | `https://api.z.ai/api/paas/v4/` |
 | [SiliconFlow](https://siliconflow.com) | 🟢 Free | Several small open models permanently free | Modest free-model limits | ❔ | `https://api.siliconflow.com/v1` |
 | [OVHcloud AI Endpoints](https://endpoints.ai.cloud.ovh.net) | 🟢 Free | Try catalog models anonymously, no key | A few requests/min per IP | ✅ | `https://oai.endpoints.kepler.ai.cloud.ovh.net/v1` |

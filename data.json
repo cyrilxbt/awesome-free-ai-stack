@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-29",
   "categories": [
     { "id": "llm", "icon": "🧠", "name": "LLM APIs", "blurb": "Hosted chat/completion APIs you can call for $0." },
     { "id": "coding", "icon": "👩‍💻", "name": "Coding agents & IDEs", "blurb": "AI pair programmers with a real free tier, or open source and bring-your-own-key." },
@@ -21,6 +21,7 @@
     { "n": "Hugging Face Inference Providers", "u": "https://huggingface.co/docs/inference-providers", "c": "llm", "t": "renews", "card": "no", "what": "Small monthly credit routed to many providers through one HF token.", "limits": "Credit is small on free accounts; PRO accounts get more.", "base": "https://router.huggingface.co/v1" },
     { "n": "Cohere", "u": "https://dashboard.cohere.com", "c": "llm", "t": "renews", "card": "no", "what": "Trial key for Command, Embed and Rerank models.", "limits": "Monthly call cap; trial keys are not allowed for production use.", "base": "https://api.cohere.ai/compatibility/v1" },
     { "n": "SambaNova Cloud", "u": "https://cloud.sambanova.ai", "c": "llm", "t": "free", "card": "no", "what": "Free tier on fast hosted Llama, DeepSeek and Qwen models.", "limits": "Per-model rate limits; heavier use needs a paid tier.", "base": "https://api.sambanova.ai/v1" },
+    { "n": "Seb AI", "u": "https://sebaioffical.lovable.app", "c": "llm", "t": "free", "card": "no", "what": "Free AI chat with no sign-up; free S1 Mini, S1, S1 Pro, S2, Coder and S3 models, premium S4 and S4.1, API available, tools and reasoning supported, trained by Seb AI Inc." },
     { "n": "Z.ai GLM Flash models", "u": "https://z.ai", "c": "llm", "t": "free", "card": "?", "what": "Selected GLM 'Flash' text and vision models are priced at $0.", "limits": "Only Flash variants are free; concurrency limits apply.", "base": "https://api.z.ai/api/paas/v4/" },
     { "n": "SiliconFlow", "u": "https://siliconflow.com", "c": "llm", "t": "free", "card": "?", "what": "Several small open models (text, embedding, image) are permanently free.", "limits": "Free-model rate limits are modest; larger models are paid.", "base": "https://api.siliconflow.com/v1" },
     { "n": "Scaleway Generative APIs", "u": "https://www.scaleway.com/en/generative-apis/", "c": "llm", "t": "once", "card": "yes", "what": "EU-hosted open models with a free starter token allowance.", "limits": "Free tokens are one-off; billing account required.", "base": "https://api.scaleway.ai/v1" },
