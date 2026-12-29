@@ -47,6 +47,7 @@
     { "n": "Leonardo.Ai", "u": "https://leonardo.ai", "c": "media", "t": "renews", "card": "no", "what": "Image generation app with daily free tokens.", "limits": "Daily token allowance; free images are public." },
     { "n": "Ideogram", "u": "https://ideogram.ai", "c": "media", "t": "renews", "card": "no", "what": "Image model that is good at rendering text, with free weekly credits.", "limits": "Slow queue and public generations on the free plan." },
     { "n": "Cloudflare Workers AI (images)", "u": "https://developers.cloudflare.com/workers-ai/models/", "c": "media", "t": "renews", "card": "no", "what": "FLUX and Stable Diffusion image models from the same daily free allocation.", "limits": "Shares the daily Neurons budget with text models." },
+    { "n": "VidTidy", "u": "https://vidtidy.cn", "c": "media", "t": "once", "card": "no", "what": "Clean up your own videos/photos: AI subtitle/watermark cleanup for own recordings, HD restore, transcript extraction, forgery-trace check.", "limits": "50 free credits on signup (one-time); extra credits paid; Chinese UI." },
 
     { "n": "Jina AI Embeddings & Reranker", "u": "https://jina.ai", "c": "embed", "t": "once", "card": "no", "what": "Free API key with a large token grant for embeddings, rerank and Reader.", "limits": "One-time token grant; rate limits per key." },
     { "n": "Voyage AI", "u": "https://www.voyageai.com", "c": "embed", "t": "once", "card": "no", "what": "Free token allowance on embedding and rerank models.", "limits": "Low rate limits until a payment method is added." },

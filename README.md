@@ -67,7 +67,7 @@ Swap `base_url` for any other entry with a base URL (Groq, OpenRouter, Cerebras,
 
 - [🧠 LLM APIs](#-llm-apis) (17)
 - [👩‍💻 Coding agents & IDEs](#-coding-agents--ides) (11)
-- [🎨 Image, video & voice](#-image-video--voice) (7)
+- [🎨 Image, video & voice](#-image-video--voice) (8)
 - [🧬 Embeddings & rerank](#-embeddings--rerank) (5)
 - [🔎 Search & scraping](#-search--scraping) (7)
 - [⚡ Free GPUs & notebooks](#-free-gpus--notebooks) (6)
@@ -122,6 +122,7 @@ Swap `base_url` for any other entry with a base URL (Groq, OpenRouter, Cerebras,
 | [Leonardo.Ai](https://leonardo.ai) | 🔁 Renews | Image generation with daily free tokens | Free images are public | ✅ |
 | [Ideogram](https://ideogram.ai) | 🔁 Renews | Image model great at rendering text | Slow queue, public generations | ✅ |
 | [Cloudflare Workers AI (images)](https://developers.cloudflare.com/workers-ai/models/) | 🔁 Renews | FLUX and Stable Diffusion from the daily allocation | Shares daily Neurons budget | ✅ |
+| [VidTidy](https://vidtidy.cn) | 🎁 One-time | Clean up your own videos/photos: AI subtitle/watermark cleanup, HD restore, transcript extraction | 50 free credits on signup; extra credits paid; Chinese UI | ✅ |
 
 ## 🧬 Embeddings & rerank
 
