@@ -155,6 +155,7 @@ Swap `base_url` for any other entry with a base URL (Groq, OpenRouter, Cerebras,
 | [Lightning AI Studios](https://lightning.ai) | 🔁 Renews | Cloud IDE/notebooks with monthly GPU credits | Monthly credits; verification | ✅ |
 | [Modal](https://modal.com) | 🔁 Renews | Serverless GPUs from Python | Monthly credit; concurrency caps | ❔ |
 | [Hugging Face ZeroGPU](https://huggingface.co/docs/hub/spaces-zerogpu) | 🔁 Renews | Shared H200-class GPUs for Spaces | Daily quota; hosting needs PRO | ✅ |
+| [BotsTest AI Lab](https://ai.botstest.com/) | 🟢 Free | Browser 3D robotics & embodied-AI simulator (74 MuJoCo robots, 41 tasks) | Runs locally via WebAssembly; no sign-up |
 
 ## 💻 Run it locally
 
